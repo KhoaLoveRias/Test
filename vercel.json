@@ -1,0 +1,59 @@
+{
+  "rewrites": [
+    {
+      "source": "/api",
+      "destination": "https://api.souavzy.vip/api.php/provide/vod/"
+    },
+    {
+      "source": "/api/",
+      "destination": "https://api.souavzy.vip/api.php/provide/vod/"
+    },
+    {
+      "source": "/api/:path*",
+      "destination": "https://api.souavzy.vip/api.php/provide/vod/:path*"
+    },
+    {
+      "source": "/api2",
+      "destination": "https://apiyutu.com/api.php/provide/vod/"
+    },
+    {
+      "source": "/api2/",
+      "destination": "https://apiyutu.com/api.php/provide/vod/"
+    },
+    {
+      "source": "/api2/:path*",
+      "destination": "https://apiyutu.com/api.php/provide/vod/:path*"
+    },
+    {
+      "source": "/api3",
+      "destination": "https://jipinvip1.com/api.php/provide/vod/"
+    },
+    {
+      "source": "/api3/",
+      "destination": "https://jipinvip1.com/api.php/provide/vod/"
+    },
+    {
+      "source": "/api3/:path*",
+      "destination": "https://jipinvip1.com/api.php/provide/vod/:path*"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        }
+      ]
+    }
+  ]
+}
